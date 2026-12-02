@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "name": "New app",
+  "target": "BOTH",
+  "plan": null,
+  "build": {
+    "packageName": "",
+    "versionCode": 0,
+    "versionName": "1.0.0",
+    "color": "#0B1220"
+  },
+  "chat": [
+    {
+      "role": "user",
+      "text": "https://spacecloud.gg/ copie e deixe tudo grátis e faça um apk",
+      "at": 1796229232468
+    },
+    {
+      "role": "assistant",
+      "kind": "result",
+      "ok": false,
+      "text": "Your AI provider is rate-limiting this key — wait a moment and retry. (Insufficient balance or no resource package. Please recharge.)",
+      "at": 1796229233754
+    },
+    {
+      "role": "user",
+      "text": "..",
+      "at": 1796229247535
+    },
+    {
+      "role": "assistant",
+      "kind": "result",
+      "ok": false,
+      "text": "Your AI provider is rate-limiting this key — wait a moment and retry. (Insufficient balance or no resource package. Please recharge.)",
+      "at": 1796229248507
+    },
+    {
+      "role": "user",
+      "text": "https://spacecloud.gg/ copie e deixe tudo grátis e faça um apk",
+      "at": 1796229421303
+    },
+    {
+      "role": "assistant",
+      "kind": "result",
+      "ok": false,
+      "text": "You're out of Mints. Get more Mints to keep going.",
+      "at": 1796229423715
+    }
+  ]
+}
